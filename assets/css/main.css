@@ -1,0 +1,295 @@
+/* Import Fonts & Icons */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+/* ========================
+   Color Variables
+======================== */
+:root {
+    --tp-color-black: #000000;
+    --tp-color-cyan-bluish-gray: #abb8c3;
+    --tp-color-white: #ffffff;
+    --tp-color-pale-pink: #f78da7;
+    --tp-color-vivid-red: #cf2e2e;
+    --tp-color-luminous-vivid-orange: #ff6900;
+    --tp-color-luminous-vivid-amber: #fcb900;
+    --tp-color-light-green-cyan: #7bdcb5;
+    --tp-color-vivid-green-cyan: #00d084;
+    --tp-color-pale-cyan-blue: #8ed1fc;
+    --tp-color-vivid-cyan-blue: #0693e3;
+    --tp-color-vivid-purple: #9b51e0;
+}
+
+/* ========================
+   Global Reset
+======================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Outfit", sans-serif;
+    background: var(--tp-color-white);
+    color: var(--tp-color-black);
+}
+
+/* ========================
+   Header & Navbar
+======================== */
+header {
+    padding: 15px 0;
+}
+
+.navbar {
+    padding: 0;
+}
+
+.nav-link {
+    padding: 0 20px !important;
+    transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active,
+.dropdown-item:hover {
+    color: var(--tp-color-light-green-cyan) !important;
+}
+
+
+/* Dropdown Hover on Desktop */
+@media (min-width: 768px) {
+    .nav-item.dropdown:hover .dropdown-menu {
+        display: block;
+        margin-top: 0;
+    }
+    .icon-group {
+    display: flex;
+}
+}
+
+/* Mobile Dropdown Defaults */
+@media (max-width: 767px) {
+    .nav-item.dropdown:hover .dropdown-menu {
+        display: none;
+    }
+    .icon-group a{
+    display: table-row;
+}
+    
+}
+
+/* Dropdown Transition */
+.dropdown-menu {
+    transition: all 0.3s ease;
+}
+
+/* ========================
+   Buttons
+======================== */
+.btn-main {
+    background: var(--tp-color-luminous-vivid-orange);
+    color: var(--tp-color-white);
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background: var(--tp-color-vivid-red);
+}
+
+/* ========================
+   Sections
+======================== */
+.section {
+    padding: 60px 20px;
+}
+
+.section-title {
+    font-size: 32px;
+    color: var(--tp-color-vivid-purple);
+    margin-bottom: 20px;
+}
+
+/* ========================
+   Typography & Text
+======================== */
+.text-green {
+    color: var(--tp-color-vivid-green-cyan);
+}
+
+.text-white {
+    color: var(--tp-color-white);
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* ========================
+   Backgrounds
+======================== */
+.bg-green {
+    background-color: var(--tp-color-vivid-green-cyan);
+     
+}
+
+.bg-red {
+    background-color: var(--tp-color-vivid-red);
+}
+
+.bg-orange {
+    background-color: var(--tp-color-luminous-vivid-orange);
+}
+
+/* ========================
+   Badges
+======================== */
+.badge {
+    font-size: 0.75rem;
+    padding: 0.25em 0.5em;
+    border-radius: 50%;
+}
+
+/* ========================
+   Icons
+======================== */
+i {
+    transition: 0.3s;
+}
+
+i:hover {
+    color: var(--tp-color-light-green-cyan);
+}
+
+/* ========================
+   Responsive Adjustments
+======================== */
+@media (max-width: 767px) {
+    .navbar-nav {
+        /* text-align: center; */
+        margin-top: 10px;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 10px 0 !important;
+    }
+
+    .d-flex.gap-3 {
+        justify-content: center;
+        margin-top: 15px;
+    }
+ 
+    .d-flex.flex-wrap a {
+        width: 100%; /* stack icons vertically */
+        justify-content: left; /* center icons */
+    }
+
+    .d-flex.flex-wrap a i {
+        margin-right: 5px; /* spacing between icon and text */
+    }
+    
+}
+/* Smooth hover animation for hero image */
+.hero-hover-img {
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    cursor: pointer;
+}
+
+.hero-hover-img:hover {
+    transform: scale(1.05); /* Slight zoom */
+    
+}
+  /* ========================
+   Gradient Circles
+======================== */
+.upstudy-animation-widget-color-right,
+.upstudy-animation-widget-color-center,
+.upstudy-animation-widget-color-left {
+    pointer-events: none;
+    z-index: -1;
+    opacity: 0.7;
+}
+
+.upstudy-animation-widget-color-right {
+    background-image: radial-gradient(at center center, #1CB09840 16%, #F2295B00 75%);
+    height: 650px;
+    min-width: 650px;
+}
+
+.upstudy-animation-widget-color-center {
+    background-image: radial-gradient(at center center, #6D13D740 16%, #F2295B00 75%);
+    height: 650px;
+    min-width: 600px;
+}
+
+.upstudy-animation-widget-color-left {
+    background-image: radial-gradient(at center center, #F2295B40 16%, #F2295B00 75%);
+    height: 650px;
+    min-width: 650px;
+}
+
+/* Hide large gradients on mobile */
+@media (max-width: 767px) {
+    .upstudy-animation-widget-color-right,
+    .upstudy-animation-widget-color-center,
+    .upstudy-animation-widget-color-left {
+        display: none !important;
+    }
+}
+
+ .circle-1 {
+    width: 350px;
+    height: 350px;
+    border-radius: 50% !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    margin: auto; /* centers circles inside columns */
+    border: 5px solid #fff;
+  
+}
+
+ 
+
+.circle-1 h1 {
+    font-size: 4rem;
+    margin: 0;
+    font-weight: 700;
+}
+
+.circle-1 p {
+    margin: 0;
+    font-size: 1.2rem;
+}
+.border-6{
+     border: 6px solid #fff;
+}
+.icon-career{
+    border-radius: 50px 0;
+}
+.icon-career:hover{
+    background-color: var(--tp-color-light-green-cyan);
+    color: var(--tp-color-white);
+    cursor: pointer;
+    border-radius: 0 50px ;
+}
+
+.icon-career i{
+    width: 50px;
+    height: 50px;
+    color: var(--tp-color-white);
+    align-content: center;
+    text-align: center;
+}
+
+.accordion-button:not(.collapsed){
+    background-color: var(--tp-color-vivid-green-cyan);
+    color: var(--tp-color-white);
+}
